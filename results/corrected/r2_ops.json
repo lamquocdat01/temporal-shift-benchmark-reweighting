@@ -1,0 +1,26 @@
+{
+ "plan": "docs/EXPLORATORY_PLAN_09_R2.md (commit 4ad457e)",
+ "status": "exploratory",
+ "target_event_recall": 0.9,
+ "P5": {
+  "K": 10,
+  "H": 15,
+  "benchmark_event_recall": 0.7872340425531915,
+  "note": "cue-blind; no tuning"
+ },
+ "P6": {
+  "tau": 0.9136111081450791,
+  "benchmark_event_recall": 0.9013539651837524,
+  "cue": "raw mad",
+  "backstop": null,
+  "hold": null
+ },
+ "P7": {
+  "tau": 0.946649379774485,
+  "benchmark_event_recall": 0.9013539651837524,
+  "cue": "normalised dn (median 1800)",
+  "backstop": null,
+  "hold": null
+ },
+ "rule": "bench_units.search_tau, log grid of 60 points on [1e-3, 1e2] + 25 bisection steps, 121 main clips, (b')"
+}
